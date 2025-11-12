@@ -1,0 +1,146 @@
+# =============== #
+# Unity padrão    #
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Cache do Unity (novo sistema)
+[Bb]ee/
+[Aa]rtifact[s]/
+*.pidb
+*.booproj
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.svd
+*.user
+*.userosscache
+*.swp
+*.bak
+*.orig
+*.idb
+*.pdb
+*.mdb
+
+# Cache e metadados locais
+sysinfo.txt
+*.pid
+*.db
+*.db-shm
+*.db-wal
+
+# ============================ #
+# Versão do Editor / pacotes   #
+# ============================ #
+
+# Arquivos que o Unity recria automaticamente
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# IDEs e editores
+.vscode/
+.idea/
+*.code-workspace
+
+# ============= #
+# Logs e builds  #
+# ============= #
+
+*.log
+*.stackdump
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.ipa
+*.exe
+*.dll
+*.dSYM
+*.crash
+*.sym
+*.ncb
+*.opendb
+
+# ======================= #
+# Sistema Operacional     #
+# ======================= #
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Linux
+*~
+
+# ============================ #
+# Pacotes e dependências Unity #
+# ============================ #
+
+# O Unity gera esses diretórios
+Packages/com.unity.package-manager/.cache/
+*.unitypackage
+
+# Mantém o manifest e lockfile (necessários!)
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# ============================ #
+# Scene e Assets de exemplo    #
+# ============================ #
+
+# Opcional: ignore assets temporários ou de teste
+Assets/Samples/
+Assets/Example*/
+Assets/Demo*/
+
+# ================= #
+# Configurações XR  #
+# ================= #
+
+# Caso use XR, evitar arquivos temporários gerados
+XR/
+*.xrsettings
+
+# ============================ #
+# Outras ferramentas e plugins #
+# ============================ #
+
+# Rider / JetBrains
+.idea/
+*.dotSettings
+
+# Visual Studio
+.vs/
+*.userprefs
+*.csproj
+*.sln
+
+# Collaborate (antigo)
+.collabignore
